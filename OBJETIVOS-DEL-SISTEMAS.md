@@ -4325,7 +4325,7 @@ ESTABILIDAD | ALTA
 
 
 
-![image](https://github.com/SistemasTecTlaxiaco/actividad-7-documento-de-especificacion-de-requerimientos-equpo-rmcd/assets/125328277/4f8134ec-9097-464f-b258-6c6e96b35ce8)
+![image](https://github.com/SistemasTecTlaxiaco/actividad-7-documento-de-especificacion-de-requerimientos-equpo-rmcd/assets/125328277/12b8a309-2d39-43ca-a3e2-b254c1a4d67d)
 
 
 
